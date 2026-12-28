@@ -1,0 +1,8 @@
+{
+  "name": "መጋቤ አእላፍ",
+  "description": "Church community and pastoral care management PWA with Ethiopian calendar, Amharic/English localization, automatic consultation scheduling, group contributions, fundraising, events, and Telegram bot support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

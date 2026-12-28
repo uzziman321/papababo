@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0F5A32"/>
+  <!-- Symmetrical Ethiopian Orthodox Lalibela/Meskel Processional Cross -->
+  <g stroke="#E5B94C" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top Diamond Arm & Trefoil -->
+    <polygon points="256,88 308,150 256,212 204,150" fill="#0F5A32"/>
+    <path d="M232 122L280 178M280 122L232 178" stroke="#FFFBEB" stroke-width="8"/>
+    <circle cx="256" cy="64" r="14" fill="#E5B94C" stroke="none"/>
+    <circle cx="236" cy="80" r="11" fill="#E5B94C" stroke="none"/>
+    <circle cx="276" cy="80" r="11" fill="#E5B94C" stroke="none"/>
+    <!-- Bottom Diamond Arm & Trefoil -->
+    <polygon points="256,300 308,362 256,424 204,362" fill="#0F5A32"/>
+    <path d="M232 334L280 390M280 334L232 390" stroke="#FFFBEB" stroke-width="8"/>
+    <circle cx="256" cy="448" r="14" fill="#E5B94C" stroke="none"/>
+    <circle cx="236" cy="432" r="11" fill="#E5B94C" stroke="none"/>
+    <circle cx="276" cy="432" r="11" fill="#E5B94C" stroke="none"/>
+    <!-- Left Diamond Arm & Trefoil -->
+    <polygon points="88,256 150,204 212,256 150,308" fill="#0F5A32"/>
+    <path d="M122 232L178 280M122 280L178 232" stroke="#FFFBEB" stroke-width="8"/>
+    <circle cx="64" cy="256" r="14" fill="#E5B94C" stroke="none"/>
+    <circle cx="80" cy="236" r="11" fill="#E5B94C" stroke="none"/>
+    <circle cx="80" cy="276" r="11" fill="#E5B94C" stroke="none"/>
+    <!-- Right Diamond Arm & Trefoil -->
+    <polygon points="300,256 362,204 424,256 362,308" fill="#0F5A32"/>
+    <path d="M334 232L390 280M334 280L390 232" stroke="#FFFBEB" stroke-width="8"/>
+    <circle cx="448" cy="256" r="14" fill="#E5B94C" stroke="none"/>
+    <circle cx="432" cy="236" r="11" fill="#E5B94C" stroke="none"/>
+    <circle cx="432" cy="276" r="11" fill="#E5B94C" stroke="none"/>
+  </g>
+  <!-- Central Medallion with Inner Cross -->
+  <circle cx="256" cy="256" r="56" fill="#0F5A32" stroke="#FFFBEB" stroke-width="10"/>
+  <circle cx="256" cy="256" r="44" fill="#0F5A32" stroke="#E5B94C" stroke-width="6"/>
+  <path d="M256 220V292M220 256H292" stroke="#E5B94C" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 224V288M224 256H288" stroke="#FFFBEB" stroke-width="4" stroke-linecap="round"/>
+</svg>
